@@ -58,22 +58,19 @@
           <div>
             <ul>
               <li>Tech lead for Meta's in-product <b>AI assistant</b> for advertisers; led pods of up to 10 across orgs
-                to launch it to tens of thousands of daily active users</li>
-              <li>Evolved the assistant into an agent that plans and executes advertiser actions via <b>MCP</b> tools
-                and skills with deterministic safety guardrails</li>
-              <li>Built an <b>LLM-as-judge</b> eval system that flags tool-calling failures, driving automated
-                hill-climbing on agent behavior</li>
-              <li>Established an end-to-end <b>A/B testing</b> process, validated with A/A tests, to ship 5 major
-                post-launch rollouts safely</li>
-              <li>Ideated and shipped "Ask Meta AI", letting users ask follow-ups on any text on the page; drove +9% DAU
-              </li>
-              <li>Cut MCP tool-testing from ~30 to ~5 min and skill-author onboarding from ~2 weeks to ~1 day via a
-                unified <b>Hack</b> codebase</li>
-              <li>Rebuilt the chat platform in <b>React</b> and <b>Relay</b>, cutting time-to-first-token latency 69%
-                (2.2s &rarr; 0.7s), lifting load success 80%&rarr;99%, and reducing incidents ~90%</li>
-              <li>Built a plugin and inline-widget framework rendering actionable elements (charts, deeplinks, CTAs) via
-                <b>Markdown</b> in 25%+ of responses at up to 30% CTR</li>
-              <li>Mentored 5+ engineers, ran <b>agentic architecture</b> tech talks, and drove cross-team alignment</li>
+                to launch it to tens of thousands of daily users and ship 5 major post-launch rollouts</li>
+              <li>Designed the tool and skill architecture behind the advertiser agent, so other teams could add
+                actions through <b>MCP</b> without touching the agent core; added guardrails on what it can change and
+                an <b>LLM-as-judge</b> eval suite that catches tool-calling failures before launch</li>
+              <li>Shipped "Ask Meta AI", which lets users ask follow-up questions on any text on the page; A/B tested
+                against control and lifted agent DAU 9%</li>
+              <li>Cut MCP tool-testing from ~30 to ~5 min and skill-author onboarding from ~2 weeks to ~1 day by
+                consolidating tools and skills onto one <b>PHP</b> codebase</li>
+              <li>Re-architected the chat platform in <b>React</b> and <b>Relay</b>: time-to-first-token down 69%
+                (2.2s &rarr; 0.7s), load success 80%&rarr;99%, incidents down ~90%</li>
+              <li>Built a plugin and inline-widget framework that gives other teams a lane to render charts,
+                deeplinks, and CTAs from <b>Markdown</b>; used in 25%+ of responses at up to 30% CTR</li>
+              <li>Mentored 5+ engineers and ran internal tech talks on agent architecture</li>
             </ul>
           </div>
         </div>
@@ -149,7 +146,7 @@
         </div>
         <div class="details">
           <ul>
-            <li>Backend: Python, Hack, Java, Spring, TypeScript, GraphQL, SQL</li>
+            <li>Backend: Python, PHP, Java, Spring, TypeScript, GraphQL, SQL</li>
             <li>Frontend: React, Relay, Angular, TypeScript, HTML, CSS</li>
             <li>Infrastructure: MCP, Kubernetes, Helm, Docker, Terraform, CI/CD, Linux</li>
           </ul>
